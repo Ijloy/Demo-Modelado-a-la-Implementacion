@@ -1,0 +1,25 @@
+id,nombre,email,ciudad,edad
+1,Juan Perez,juan@gmail.com,Quito,25
+2,Ana Lopez,ana@gmail.com,Guayaquil,30
+3,Carlos Ruiz,carlos@gmail.com,Cuenca,22
+4,Maria Torres,maria@gmail.com,Quito,28
+5,Pedro Silva,pedro@gmail.com,Loja,35
+6,Sofia Andrade,sofia@gmail.com,Ambato,27
+7,Diego Castillo,diego@gmail.com,Quito,40
+8,Valeria Mora,valeria@gmail.com,Manta,24
+9,Andres Vega,andres@gmail.com,Cuenca,31
+10,Daniela Cruz,daniela@gmail.com,Guayaquil,26
+11,Luis Herrera,luis@gmail.com,Loja,29
+12,Camila Paredes,camila@gmail.com,Quito,21
+13,Jose Ramirez,jose@gmail.com,Ambato,38
+14,Paula Romero,paula@gmail.com,Manta,33
+15,Fernando Salazar,fernando@gmail.com,Quito,20
+16,Dereck Proano,dereck@gmail.com,Quito,19
+17,Mateo Montero,mateo@gmail.com,Guayaquil,23
+18,Daniel Benavides,daniel@gmail.com,Cuenca,24
+19,Andrea Velez,andrea@gmail.com,Loja,32
+20,Santiago Navas,santiago@gmail.com,Quito,36
+21,Cliente Error,error@gmail.com,Quito
+22,Falta Edad,email@gmail.com,Guayaquil,
+23,,correo@gmail.com,Cuenca,25
+24,Edad Texto,texto@gmail.com,Quito,abc
