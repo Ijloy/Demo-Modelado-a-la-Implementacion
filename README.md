@@ -90,20 +90,6 @@ py main.py
 
 ---
 
-##  Diagramas UML
-
-El proyecto incluye los siguientes diagramas:
-
-### Diagrama Estructural
-- Diagrama de Clases
-
-### Diagrama Comportamental
-- Diagrama de Secuencia
-
-Estos diagramas representan el diseño utilizado para la implementación de la aplicación.
-
----
-
 ##  Características del Sistema
 
 - Interfaz gráfica intuitiva.
